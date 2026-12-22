@@ -1,0 +1,13 @@
+package com.jpeony.collection.map;
+
+import java.util.TreeMap;
+
+public class TreeMapTest {
+    public static void main(String[] args) {
+        TreeMap<String, String> treeMap = new TreeMap<>();
+
+        treeMap.put("key1", "value1");
+
+        System.out.println(treeMap.get("key1"));
+    }
+}

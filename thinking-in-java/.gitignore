@@ -1,0 +1,14 @@
+/bin/
+.idea
+.DS_Store
+node_modules
+gulpfile.js
+package.json
+*.log.*
+*.log
+.factorypath
+.project
+.classpath
+.settings/*
+/target/
+*.iml
